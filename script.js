@@ -9,9 +9,9 @@ let products = [
     { id: 7, name: "Minimalist Desk", price: 250, category: "Furniture", image: "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400&auto=format&fit=crop&q=60" },
     { id: 8, name: "Ergonomic Chair", price: 180, category: "Furniture", image: "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=400&auto=format&fit=crop&q=60" },
     { id: 9, name: "Stainless Steel Blender", price: 89, category: "Kitchen", image: "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400&auto=format&fit=crop&q=60" },
-    { id: 10, name: "Premium Knife Set", price: 145, category: "Kitchen", image: "https://images.unsplash.com/photo-1593618998160-e34014d67546?w=400&auto=format&fit=crop&q=60" },
-    { id: 11, name: "Non-stick Frying Pan", price: 55, category: "Kitchen", image: "https://images.unsplash.com/photo-1584990347449-a6e812d621b4?w=400&auto=format&fit=crop&q=60" },
-    { id: 12, name: "Digital Coffee Maker", price: 79, category: "Kitchen", image: "https://images.unsplash.com/photo-1520188613437-db7f339f4a13?w=400&auto=format&fit=crop&q=60" },
+    // { id: 10, name: "Premium Knife Set", price: 145, category: "Kitchen", image: "https://images.unsplash.com/photo-1593618998160-e34014d67546?w=400&auto=format&fit=crop&q=60" },
+    // { id: 11, name: "Non-stick Frying Pan", price: 55, category: "Kitchen", image: "https://images.unsplash.com/photo-1584990347449-a6e812d621b4?w=400&auto=format&fit=crop&q=60" },
+    // { id: 12, name: "Digital Coffee Maker", price: 79, category: "Kitchen", image: "https://images.unsplash.com/photo-1520188613437-db7f339f4a13?w=400&auto=format&fit=crop&q=60" },
     { id: 13, name: "Bamboo Cutting Board", price: 35, category: "Kitchen", image: "https://images.unsplash.com/photo-1606913084603-3e7702b01627?w=400&auto=format&fit=crop&q=60" },
     { id: 14, name: "Smart Kitchen Scale", price: 65, category: "Kitchen", image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400&auto=format&fit=crop&q=60" }
 ];
